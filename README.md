@@ -17,7 +17,7 @@ The purpose of this project was to analyze sales for the Emporium stores in the 
 
 ## Video Presentation
 
-Watch the 10-minute video: (link coming soon)
+Watch the 10-minute video: https://drive.google.com/file/d/1IcO3kPtFpoKI_UVpXPZw91GWLMmljKay/view?usp=sharing
 
 ## Analysis Questions & Key Findings
 
