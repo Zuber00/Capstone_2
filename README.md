@@ -1,5 +1,3 @@
-# Capstone_2
-
 # Capstone 2: Emporium Sales Territory Analysis
 
 Sales Performance analysis project using Python, pandas, and Matplotlib in a Jupyter Notebook.
