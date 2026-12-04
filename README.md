@@ -14,7 +14,7 @@ The purpose of this project was to analyze sales for the Emporium stores in the 
 
 - `Ahmed_sales_analysis.ipynb`: the full analysis (Questions 1 to 6, 3 charts, key findings and conclusions)
 - `Ahmed_Capstone2_Presentation.pptx`: the 5-minute presentation
-
+- Emporium's Myspace Help: https://drive.google.com/file/d/14GttmDVvquAYzQYCT-L-VcfCuhrweYyH/view?usp=sharing
 ## Video Presentation
 
 Watch the 10-minute video: https://drive.google.com/file/d/1IcO3kPtFpoKI_UVpXPZw91GWLMmljKay/view?usp=sharing
